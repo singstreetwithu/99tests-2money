@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "prompt": "一个认识两年的朋友突然拉你合伙做社区团购供应链，说现在抢下小区团长资源，三个月就能起量。你的第一反应是：",
+    "options": [
+      {
+        "key": "A",
+        "text": "先锁资源再说。你已经在脑内推演采购、分佣和扩张节奏，宁可边跑边补漏洞。",
+        "impact": { "risk": 5, "execution": 4, "instinct": 3, "resilience": 1, "leverage": 2, "ambition": 5 }
+      },
+      {
+        "key": "B",
+        "text": "先做尽调。你会拆账期、毛利、履约和最坏情形，确认自己扛得住才进场。",
+        "impact": { "risk": 2, "execution": 3, "instinct": 4, "resilience": 5, "leverage": 3, "ambition": 3 }
+      },
+      {
+        "key": "C",
+        "text": "先拿一小块区域试水。你愿意上车，但一定要用最小成本验证回款和复购。",
+        "impact": { "risk": 3, "execution": 4, "instinct": 4, "resilience": 3, "leverage": 2, "ambition": 4 }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "老板突然说，今年不给你升职 title，但愿意把一个新业务盘子交给你，利润分成高于同级。你会：",
+    "options": [
+      {
+        "key": "A",
+        "text": "直接接。头衔先放一边，能真正掌盘子和分钱的机会，比名片更值钱。",
+        "impact": { "risk": 4, "execution": 5, "instinct": 3, "resilience": 2, "leverage": 3, "ambition": 5 }
+      },
+      {
+        "key": "B",
+        "text": "先谈边界。你要确认权责、团队配置和分成规则，避免自己只背锅不分钱。",
+        "impact": { "risk": 2, "execution": 4, "instinct": 4, "resilience": 5, "leverage": 4, "ambition": 3 }
+      },
+      {
+        "key": "C",
+        "text": "口头答应，但要求先试运营一个阶段，看资源支持是不是到位。",
+        "impact": { "risk": 3, "execution": 3, "instinct": 3, "resilience": 4, "leverage": 3, "ambition": 4 }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "prompt": "你刚发奖金，市场突然出现一只大家都在讨论的高成长赛道基金，周围人都在说再不上车就晚了。你会：",
+    "options": [
+      {
+        "key": "A",
+        "text": "直接分批冲进去。你知道风口转瞬即逝，先占仓位比在岸上分析更重要。",
+        "impact": { "risk": 5, "execution": 3, "instinct": 4, "resilience": 1, "leverage": 1, "ambition": 5 }
+      },
+      {
+        "key": "B",
+        "text": "先研究底层逻辑。你更在意行业周期、估值和止损位置，不愿被情绪推着买。",
+        "impact": { "risk": 1, "execution": 3, "instinct": 5, "resilience": 5, "leverage": 2, "ambition": 2 }
+      },
+      {
+        "key": "C",
+        "text": "拿小比例仓位试试。你接受错过一部分收益，换取观察真实波动后的决策权。",
+        "impact": { "risk": 3, "execution": 3, "instinct": 4, "resilience": 3, "leverage": 2, "ambition": 3 }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "prompt": "前同事离职创业，拉你当第一个核心成员，现金不多，但承诺高期权和未来分红。你会：",
+    "options": [
+      {
+        "key": "A",
+        "text": "冲。你更看重位置和未来天花板，愿意拿几年时间赌一次阶层跃迁。",
+        "impact": { "risk": 5, "execution": 5, "instinct": 4, "resilience": 1, "leverage": 2, "ambition": 5 }
+      },
+      {
+        "key": "B",
+        "text": "先看创始人和赛道。你会把人、钱、产品和生存周期都看透再决定。",
+        "impact": { "risk": 2, "execution": 3, "instinct": 5, "resilience": 5, "leverage": 3, "ambition": 3 }
+      },
+      {
+        "key": "C",
+        "text": "保留主业先兼职支持。你不拒绝机会，但要先保住自己的底盘。",
+        "impact": { "risk": 3, "execution": 4, "instinct": 3, "resilience": 4, "leverage": 2, "ambition": 4 }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "prompt": "你随手做的一条副业内容突然爆了，私信里开始有人问能不能付费咨询、买你的方法论。你会：",
+    "options": [
+      {
+        "key": "A",
+        "text": "马上开卖。先把热度变现，哪怕产品还不完美，也要抢窗口。",
+        "impact": { "risk": 4, "execution": 4, "instinct": 5, "resilience": 2, "leverage": 2, "ambition": 5 }
+      },
+      {
+        "key": "B",
+        "text": "先整理交付框架。你宁可晚两天卖，也不想用一次性口碑毁掉长期信任。",
+        "impact": { "risk": 2, "execution": 4, "instinct": 4, "resilience": 5, "leverage": 3, "ambition": 3 }
+      },
+      {
+        "key": "C",
+        "text": "先做一轮内测。找几个样本用户低价试单，边验证边完善。",
+        "impact": { "risk": 3, "execution": 4, "instinct": 5, "resilience": 3, "leverage": 2, "ambition": 4 }
+      }
+    ]
+  }
+]
